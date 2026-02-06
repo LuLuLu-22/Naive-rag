@@ -9,6 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@langchain/openai": "^1.2.5",
+    "@langchain/textsplitters": "^1.0.1",
+    "@neondatabase/serverless": "neondatabase/serverless",
+    "drizzle-orm": "^0.45.1",
+    "langchain": "^1.2.18",
+    "neondatabase": "^0.0.1-security",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
